@@ -1,4 +1,4 @@
-XTML comes with a standard library of built-in functions under the `std` namespace. These functions can be used inside `<xtml>` blocks to perform common tasks such as string manipulation, array handling, random values, and printing.
+XTML comes with a standard library of built-in functions under the `std` namespace. These functions can be used inside `<xtml>` blocks with the `native` keyword to perform common tasks such as string manipulation, array handling, random values, and printing.
 
 ---
 
@@ -49,17 +49,17 @@ XTML comes with a standard library of built-in functions under the `std` namespa
 ```xtml
 <xtml>
     var name = "XTML";
-    var upperName = std::toUpper(name); // "XTML"
-    var len = std::len(name);           // 4
-    var randomStr = std::randStr(8);    // e.g. "fJ3kL9pQ"
+    var upperName = native std::toUpper(name); // "XTML"
+    var len = native std::len(name);           // 4
+    var randomStr = native std::randStr(8);    // e.g. "fJ3kL9pQ"
     var array = [10, 20, 30];
-    var second = std::get(array, 1);    // 20
-    var count = std::count(array);      // 3
-    var id = std::uuid();               // e.g. "3f2504e0-4f89-11d3-9a0c-0305e82c3301"
+    var second = native std::get(array, 1);    // 20
+    var count = native std::count(array);      // 3
+    var id = native std::uuid();               // e.g. "3f2504e0-4f89-11d3-9a0c-0305e82c3301"
 </xtml>
 ```
 
 **Notes**
-* All function calls must be inside `<xtml>` blocks.
+* All function calls must be inside `<xtml>` blocks with the `native` keyword.
 * Functions will validate argument types; invalid calls return an empty value and print an error.
 * The std namespace is automatically available in XTML templates.
