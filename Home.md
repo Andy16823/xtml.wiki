@@ -42,3 +42,38 @@ Run `xtml build example.xtml`
 <h1>XTML Demo</h1>
 <p>Squared: 25</p>
 ```
+
+## 4. Features Overview
+
+XTML supports:
+* Variables and expressions
+* Functions and user-defined functions
+* Loops `while` ``For` and conditions `if` `else if` `else`
+* Inline HTML generation
+* Side-Effects using the `expr` keyword to buffer the output into an variable
+* Module system for custom native functions (DLLs)
+* Native helper functions (e.g., std::randStr)
+
+## 5. Modules (DLL Support)
+You can extend XTML by writing your own modules in C++.
+A module inherits from the `Module` class and registers functions via the `FunctionRegistry`.
+
+Modules are loaded automatically when you call a function defined inside them.
+
+A detailed module tutorial can be found in the `Modules` wiki page.
+
+## 6. File Structure
+```
+project/
+ ├─ index.xtml
+ ├─ functions.xtml   (optional)
+ └─ modules/         (optional DLL extensions)
+```
+
+## 7. Support and Contributions
+
+* Issues and feature requests can be submitted on GitHub.
+* Pull requests are welcome. 
+* The project is licensed under MIT.
+
+
